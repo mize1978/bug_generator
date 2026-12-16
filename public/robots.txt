@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bug-generator.onrender.com/sitemap.xml
+Sitemap: https://bug.mizely.jp/sitemap.xml

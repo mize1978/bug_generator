@@ -8,7 +8,7 @@
 仕事・恋愛・勉強・プログラミング・日常の「あるある」を、架空のエラーログとして生成します。<br>
 AIによる診断や実際のコード解析は行いません。
 
-[**遊んでみる ↗**](https://bug-generator.onrender.com) · [GitHub](https://github.com/mize1978/bug_generator)
+[**遊んでみる ↗**](https://bug.mizely.jp) · [GitHub](https://github.com/mize1978/bug_generator)
 
 ![Ruby](https://img.shields.io/badge/Ruby-3.2.3-CC342D?style=flat-square&logo=ruby)
 ![Rails](https://img.shields.io/badge/Rails-7.2-CC0000?style=flat-square&logo=rubyonrails)
